@@ -1,0 +1,4 @@
+.env
+images/
+*.log
+.DS_Store
